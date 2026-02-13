@@ -1,0 +1,19 @@
+body {
+	height: 100vh;
+}
+
+main {
+	display: grid;
+	grid-template-columns: 200px 200px 200px;
+	grid-template-rows: 200px 200px 200px;
+}
+
+#box1 {
+	background-color: red;
+}
+#box1 {
+	background-color: blue;
+}
+#box1 {
+	background-color: green;
+}
